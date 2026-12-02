@@ -51,8 +51,15 @@ AI-powered assistant for sales, operations, billing and collections, covering da
 
 ## 💼 Experience
 
-**AI & ML Intern, Firmusoft Solutions** · *Apr 2025 – May 2025*
-Developed a YOLOv8-based vehicle detection and counting system for traffic footage, with real-time CV pipelines that output annotated video and GIFs.
+### Software Engineering Intern · AECOM
+*Aug 2025 – Dec 2025 · Remote*
+- Contributed to an **AI-powered Predictive Maintenance System for Kochi Water Metro**
+- Worked on software development and system integration to improve operational efficiency
+
+### AI & ML Intern · Firmusoft Solutions
+*Apr 2025 – May 2025 · On-site*
+- Built a **YOLOv8 vehicle detection and counting system** for traffic footage
+- Produced real-time annotated video and GIF outputs with Python and OpenCV
 
 ---
 
