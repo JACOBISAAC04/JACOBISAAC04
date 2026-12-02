@@ -33,6 +33,11 @@ Built during my internship. A YOLOv8 pipeline that detects and counts cars and t
 
 `YOLOv8` `OpenCV` `Python`
 
+### 🤟 Cloud-Based ISL Translation System
+A real-time Indian Sign Language translator with sentiment-aware speech-to-sign translation, built on Google Cloud.
+
+`GCP` `Vertex AI` `Cloud Functions` `Pub/Sub` `BigQuery`
+
 ### 📊 [Skylark BI Agent](https://github.com/JACOBISAAC04/skylark-bi-agent): AI business intelligence assistant
 AI-powered assistant for sales, operations, billing and collections, covering data cleaning, BI logic and AI-generated insights.
 
@@ -51,8 +56,15 @@ AI-powered assistant for sales, operations, billing and collections, covering da
 
 ## 💼 Experience
 
-**AI & ML Intern, Firmusoft Solutions** · *Apr 2025 – May 2025*
-Developed a YOLOv8-based vehicle detection and counting system for traffic footage, with real-time CV pipelines that output annotated video and GIFs.
+### Software Engineering Intern · AECOM
+*Aug 2025 – Dec 2025 · Remote*
+- Contributed to an **AI-powered Predictive Maintenance System for Kochi Water Metro**
+- Worked on software development and system integration to improve operational efficiency
+
+### AI & ML Intern · Firmusoft Solutions
+*Apr 2025 – May 2025 · On-site*
+- Built a **YOLOv8 vehicle detection and counting system** for traffic footage
+- Produced real-time annotated video and GIF outputs with Python and OpenCV
 
 ---
 
@@ -77,7 +89,11 @@ Developed a YOLOv8-based vehicle detection and counting system for traffic foota
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
