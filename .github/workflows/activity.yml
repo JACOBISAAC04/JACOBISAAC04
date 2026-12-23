@@ -1,4 +1,4 @@
-name: Update scoreboard
+name: Update activity
 
 on:
   schedule:
@@ -13,14 +13,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 .github/scripts/scoreboard.py
+      - run: python3 .github/scripts/activity.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if changed
         run: |
-          git add assets/scoreboard.svg
+          git add assets/activity-dark.svg assets/activity-light.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update scoreboard"
+          git commit -m "Update activity"
           git push
