@@ -97,8 +97,6 @@ AI-powered assistant for sales, operations, billing and collections, covering da
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=JACOBISAAC04&theme=dark&hide_border=true" alt="GitHub streak" />
-
-**Open to internships, CV/ML projects and collaborations. Let's connect!**
+<a href="https://www.linkedin.com/in/jacob-isaac-137426291/"><img src="assets/scoreboard.svg" width="100%" alt="GitHub scoreboard: total contributions, current and longest streak, and weekly activity. Open to internships, CV/ML projects and collaborations." /></a>
 
 </div>
