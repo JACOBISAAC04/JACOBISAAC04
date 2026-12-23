@@ -8,92 +8,37 @@
 
 </div>
 
----
+<div align="center">
 
-## 🚀 Featured Projects
+<h2><a href="https://github.com/JACOBISAAC04"><img src="assets/h-projects.svg" width="100%" alt="Featured Projects" /></a></h2>
 
-### 🐾 [SafePaws](https://github.com/JACOBISAAC04/SafePaws): stray dog detection and aggression alerts
-Detects and tracks stray dogs in street video, classifies each one as **calm or aggressive**, and flags threats to nearby people (proximity, running dogs, packs).
-- Fine-tuned **YOLOv8n + ByteTrack**: **0.69 mAP50** on dogs
-- **ResNet50V2** behaviour classifier with class-weighted loss: **~93% val accuracy** (up from ~57–72% with EfficientNetB0)
+<a href="https://github.com/JACOBISAAC04/SafePaws"><img src="assets/p-safepaws.svg" width="386" alt="SafePaws: stray dog detection and aggression alerts. YOLOv8n + ByteTrack (0.69 mAP50), ResNet50V2 behaviour classifier (~93% val accuracy, up from ~57–72% with EfficientNetB0). PyTorch, TensorFlow, OpenCV" /></a>
+<a href="https://github.com/JACOBISAAC04/Bullseye.Ai"><img src="assets/p-bullseye.svg" width="386" alt="Bullseye.Ai: adaptive, agentic AI basketball shooting coach (in progress)" /></a>
+<a href="https://github.com/JACOBISAAC04/vehicle-detection-yolo"><img src="assets/p-vehicles.svg" width="386" alt="Vehicle Detection: YOLOv8 pipeline that counts cars and trucks in traffic footage" /></a>
+<a href="https://github.com/JACOBISAAC04/skylark-bi-agent"><img src="assets/p-skylark.svg" width="386" alt="Skylark BI Agent: AI business intelligence assistant for sales, operations, billing and collections" /></a>
 
-`PyTorch` `YOLOv8` `TensorFlow` `OpenCV`
+<a href="https://github.com/JACOBISAAC04/Docker-Cloud-Computing-Project"><img src="assets/btn-docker.svg" height="44" alt="Docker Cloud Computing Project" /></a>
+<a href="https://github.com/JACOBISAAC04/FieldOps"><img src="assets/btn-fieldops.svg" height="44" alt="FieldOps" /></a>
+<a href="https://github.com/JACOBISAAC04/neetcode-submissions"><img src="assets/btn-neetcode.svg" height="44" alt="NeetCode submissions: DSA in Java" /></a>
 
-### 🏀 [Bullseye.Ai](https://github.com/JACOBISAAC04/Bullseye.Ai): AI basketball shooting coach *(in progress)*
-An adaptive, agentic AI coach that analyses your shooting and gives personalised feedback to improve your shot. Being built as a deployed web app.
+<h2><a href="https://github.com/JACOBISAAC04"><img src="assets/h-experience.svg" width="100%" alt="Experience" /></a></h2>
 
-`Computer Vision` `Agentic AI` `Web`
+<a href="https://github.com/JACOBISAAC04"><img src="assets/x-aecom.svg" width="386" alt="Software Engineering Intern at AECOM, Aug to Dec 2025, remote. AI-powered Predictive Maintenance System for Kochi Water Metro" /></a>
+<a href="https://github.com/JACOBISAAC04"><img src="assets/x-firmusoft.svg" width="386" alt="AI and ML Intern at Firmusoft Solutions, Apr to May 2025, on-site. YOLOv8 vehicle detection and counting system" /></a>
 
-### 🚗 [Vehicle Detection (YOLO)](https://github.com/JACOBISAAC04/vehicle-detection-yolo): traffic counting
-Built during my internship. A YOLOv8 pipeline that detects and counts cars and trucks in traffic footage and outputs annotated video and GIFs.
+<h2><a href="https://github.com/JACOBISAAC04"><img src="assets/h-stack.svg" width="100%" alt="Tech Stack" /></a></h2>
 
-`YOLOv8` `OpenCV` `Python`
+<a href="https://github.com/JACOBISAAC04"><img src="assets/s-lang.svg" width="256" alt="Languages: Python, Java, JavaScript, Go, C, SQL" /></a>
+<a href="https://github.com/JACOBISAAC04"><img src="assets/s-ai.svg" width="256" alt="AI and vision: PyTorch, TensorFlow, YOLOv8, OpenCV, NumPy, Pandas" /></a>
+<a href="https://github.com/JACOBISAAC04"><img src="assets/s-web.svg" width="256" alt="Web and tools: React, Node.js, FastAPI, Docker, Git, Linux" /></a>
 
-### 📊 [Skylark BI Agent](https://github.com/JACOBISAAC04/skylark-bi-agent): AI business intelligence assistant
-AI-powered assistant for sales, operations, billing and collections, covering data cleaning, BI logic and AI-generated insights.
+<h2><a href="https://github.com/JACOBISAAC04"><img src="assets/h-now.svg" width="100%" alt="Currently" /></a></h2>
 
-`Python` `Pandas` `LLM Agents`
+<a href="https://github.com/JACOBISAAC04"><img src="assets/now.svg" width="700" alt="Building Bullseye.Ai. Deepening PyTorch, object tracking and model deployment (ONNX/TensorRT). Practising DSA in Java and Python. Playing basketball when I'm not coding" /></a>
 
-<details>
-<summary><b>More projects</b></summary>
+</div>
 
-- 🐳 [Docker Cloud Computing Project](https://github.com/JACOBISAAC04/Docker-Cloud-Computing-Project): containerisation and cloud-computing concepts
-- ☕ [FieldOps](https://github.com/JACOBISAAC04/FieldOps): Java application
-- 🧩 [NeetCode Submissions](https://github.com/JACOBISAAC04/neetcode-submissions): DSA solutions in Java
-
-</details>
-
----
-
-## 💼 Experience
-
-### Software Engineering Intern · AECOM
-*Aug 2025 – Dec 2025 · Remote*
-- Contributed to an **AI-powered Predictive Maintenance System for Kochi Water Metro**
-- Worked on software development and system integration to improve operational efficiency
-
-### AI & ML Intern · Firmusoft Solutions
-*Apr 2025 – May 2025 · On-site*
-- Built a **YOLOv8 vehicle detection and counting system** for traffic footage
-- Produced real-time annotated video and GIF outputs with Python and OpenCV
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**AI / ML & Computer Vision**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=ultralytics&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Web & Tools**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-## 🌱 Currently
-
-- 🔭 Building **Bullseye.Ai**
-- 📚 Deepening **PyTorch**, object tracking and model deployment (ONNX/TensorRT)
-- 🧠 Practising DSA in Java and Python
-- 🏀 Playing basketball when I'm not coding
-
----
+<br />
 
 <div align="center">
 
