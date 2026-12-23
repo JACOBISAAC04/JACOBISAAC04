@@ -1,14 +1,10 @@
 <div align="center">
 
-# Hi, I'm Jacob Isaac 👋
+<a href="https://jacobisaac04.github.io/"><img src="assets/header.svg" width="100%" alt="Jacob Isaac: B.Tech CSE at Amrita Vishwa Vidyapeetham. Computer vision, AI/ML and full-stack." /></a>
 
-### B.Tech CSE @ Amrita Vishwa Vidyapeetham · Computer Vision · AI/ML · Full-Stack
-
-I build things that see, learn and help people, from real-time detection pipelines to AI agents.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=githubpages&logoColor=white)](https://jacobisaac04.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jacob-isaac-137426291/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JACOBISAAC04)
+<a href="https://jacobisaac04.github.io/"><img src="assets/btn-portfolio.svg" height="48" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/jacob-isaac-137426291/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>
+<a href="https://github.com/JACOBISAAC04"><img src="assets/btn-github.svg" height="48" alt="GitHub" /></a>
 
 </div>
 
