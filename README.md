@@ -97,6 +97,8 @@ AI-powered assistant for sales, operations, billing and collections, covering da
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/jacob-isaac-137426291/"><img src="assets/scoreboard.svg" width="100%" alt="GitHub scoreboard: total contributions, current and longest streak, and weekly activity. Open to internships, CV/ML projects and collaborations." /></a>
+<a href="https://github.com/JACOBISAAC04"><img src="assets/scoreboard.svg" width="100%" alt="GitHub scoreboard: total contributions, current and longest streak, and weekly activity" /></a>
+
+<a href="https://www.linkedin.com/in/jacob-isaac-137426291/"><img src="assets/btn-internships.svg" width="534" alt="Open to internships, CV/ML projects and collaborations: connect on LinkedIn" /></a>
 
 </div>

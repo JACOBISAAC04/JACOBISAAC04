@@ -156,17 +156,16 @@ def render(days, today):
     rim = f'<path class="nt" fill="none" stroke="#E6E6E6" stroke-width="2" d="{net}"/><path fill="{M}" d="M{rx - 30} {ry}h60v5h-60z"/>'
     swish = f'<g class="sw">{text("SWISH!", rx, ry - 82, 16, G, .5)}</g>'
     label = (f"GitHub activity. {s['total']} total contributions, current streak {s['cur']} {unit(s['cur']).lower()}, "
-             f"longest streak {s['best']} {unit(s['best']).lower()}. Open to internships.")
+             f"longest streak {s['best']} {unit(s['best']).lower()}.")
     title = "".join(text("HIGH SCORES", 50 + d, 78 + d, 36, c) for d, c in ((8, P), (4, M), (0, Y)))
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="{label}">
-<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path stroke="#121212" d="M0 .5h40M.5 0v40"/></pattern><pattern id="l" width="4" height="4" patternUnits="userSpaceOnUse"><path fill-opacity=".24" d="M0 0h4v2H0z"/></pattern><clipPath id="c"><rect width="1200" height="660" rx="10"/></clipPath></defs>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 596" width="1200" height="596" role="img" aria-label="{label}">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path stroke="#121212" d="M0 .5h40M.5 0v40"/></pattern><pattern id="l" width="4" height="4" patternUnits="userSpaceOnUse"><path fill-opacity=".24" d="M0 0h4v2H0z"/></pattern><clipPath id="c"><rect width="1200" height="596" rx="10"/></clipPath></defs>
 <style>.bl{{animation:bl 1s steps(1) infinite}}@keyframes bl{{50%{{opacity:0}}}}.ic{{animation:ic 1.2s steps(2) infinite}}@keyframes ic{{50%{{transform:translateY(-8px)}}}}.sp{{animation:sp 1.2s steps(8) infinite}}@keyframes sp{{to{{transform:rotate(360deg)}}}}{"".join(css)}@media(prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>
-<g clip-path="url(#c)"><path d="M0 0h1200v660H0z"/><path fill="url(#g)" d="M0 0h1200v660H0z"/>
+<g clip-path="url(#c)"><path d="M0 0h1200v596H0z"/><path fill="url(#g)" d="M0 0h1200v596H0z"/>
 {title}{text(f"LAST {WEEKS} WEEKS", 1150, 70, 14, C, 1)}
 {"".join(out)}
 <path fill="{O}" d="M0 {base}h1200v4H0z"/>{hoop}{ball}{rim}{swish}
-<path fill="{Y}" d="M0 594h1200v66H0z"/>{text("CONTINUE?", 50, 636, 18, "#000", 0, 'class="bl"')}{text("OPEN TO INTERNSHIPS + COLLABS", 1150, 636, 18, "#000", 1)}
-<path fill="url(#l)" d="M0 0h1200v660H0z"/></g></svg>
+<path fill="url(#l)" d="M0 0h1200v596H0z"/></g></svg>
 '''
 
 
