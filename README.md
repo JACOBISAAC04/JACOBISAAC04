@@ -17,7 +17,11 @@ From real-time detection pipelines to AI agents.
 
 </div>
 
-Also starring: [Skylark BI Agent](https://github.com/JACOBISAAC04/skylark-bi-agent), an AI business intelligence assistant, and my [NeetCode solutions](https://github.com/JACOBISAAC04/neetcode-submissions) in Java.
+<div align="center">
+
+<a href="https://github.com/JACOBISAAC04/skylark-bi-agent"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/strip-skylark.jpg" /><img src="assets/strip-skylark.webp" width="384" alt="Also starring: Skylark BI Agent, an AI business intelligence assistant" /></picture></a> <a href="https://github.com/JACOBISAAC04/neetcode-submissions"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/strip-neetcode.jpg" /><img src="assets/strip-neetcode.webp" width="384" alt="NeetCode: my DSA solutions in Java" /></picture></a>
+
+</div>
 
 <h2><a href="https://github.com/JACOBISAAC04"><img src="assets/h-experience.png" height="52" alt="Origin Story: experience" /></a></h2>
 
