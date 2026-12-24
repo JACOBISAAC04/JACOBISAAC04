@@ -80,11 +80,16 @@ def render(days, today):
     best_week = max((i for i, v in enumerate(tot) if v == top), default=None)
     plural = lambda n: "day" if n == 1 else "days"
     first = f"since {s['first']:%B %Y}" if s["first"] else "so far"
-    items = [(str(s["total"]), "CONTRIBUTIONS", first.upper()),
-             (str(s["best"]), f"{plural(s['best'])} in a row".upper(), "LONGEST STREAK")]
-    # A running streak is worth showing; otherwise show how many days had activity.
-    items.append((str(s["cur"]), f"{plural(s['cur'])} in a row".upper(), "CURRENT STREAK") if s["cur"]
-                 else (str(active), f"active {plural(active)}".upper(), f"IN {WEEKS} WEEKS"))
+    if s["cur"]:
+        streak = "ACTIVE TODAY" if s["last"] == today else "KEEP IT ALIVE"
+    else:
+        streak = f"LAST ACTIVE {s['last']:%b} {s['last'].day}".upper() if s["last"] else "READY TO START"
+    since = f"SINCE {s['first']:%b %Y}".upper() if s["first"] else "SO FAR"
+    longest = f"{s['best_to']:%b %Y}".upper() if s["best"] else "NOT YET"
+    items = [(str(s["total"]), "CONTRIBUTIONS", since),
+             (str(s["cur"]), "CURRENT STREAK", streak),
+             (str(s["best"]), "LONGEST STREAK", longest),
+             (str(active), f"ACTIVE {plural(active)}".upper(), f"IN {WEEKS} WEEKS")]
     W, H, base = 772, 372, 312
     out = [f'<path fill="url(#s)" d="M0 0h{W}v{H}H0z"/><path fill="url(#h)" mask="url(#f)" d="M0 0h{W}v{H}H0z"/>']
     # ink speed lines behind the skyline
@@ -93,11 +98,19 @@ def render(days, today):
         a = i * 2.39996
         r0, r1, da = 230 + 47 * (i * 7 % 5), 900, .004 + .0035 * (i % 3)
         out.append(f'<path fill="{INK}" opacity=".7" d="M{cx + r0 * math.cos(a):.0f} {cy + r0 * math.sin(a):.0f}L{cx + r1 * math.cos(a - da):.0f} {cy + r1 * math.sin(a - da):.0f}L{cx + r1 * math.cos(a + da):.0f} {cy + r1 * math.sin(a + da):.0f}Z"/>')
-    for i, (n, a, b) in enumerate(items):
-        x, y, w, h = 22 + i * 246, 22, 236, 72
-        nx = x + 14 + width(n, 50, "d") + 12
-        out.append(f'<path fill="{PAPER}" stroke="{INK}" stroke-width="3" d="M{x} {y}h{w}v{h}h-{w}z"/>'
-                   + text(n, x + 14, y + 58, 50, RED, "d") + text(a, nx, y + 34, 15.5, INK) + text(b, nx, y + 55, 13, INK))
+    # boxes are as wide as their text; everything shrinks together if the numbers get long
+    need = lambda k: [width(n, 46 * k, "d") + max(width(a, 14 * k), width(b, 12.5 * k)) + 9 * k + 22 for n, a, b in items]
+    k, gap, room = 1, 8, W - 44
+    while sum(need(k)) + 3 * gap > room:
+        k *= .97
+    spare, x = (room - 3 * gap - sum(need(k))) / 4, 22
+    for (n, a, b), w in zip(items, need(k)):
+        w += spare
+        tx = x + 11 + spare / 2
+        nx = tx + width(n, 46 * k, "d") + 9 * k
+        out.append(f'<path fill="{PAPER}" stroke="{INK}" stroke-width="3" d="M{x:.1f} 22h{w:.1f}v72h-{w:.1f}z"/>'
+                   + text(n, tx, 58 + 19 * k, 46 * k, RED, "d") + text(a, nx, 54, 14 * k, INK) + text(b, nx, 54 + 20 * k, 12.5 * k, INK))
+        x += w + gap
     step, bw, hmax = (W - 44) / WEEKS, 23, 158
     for i, (w, v) in enumerate(zip(weeks, tot)):
         x = 22 + i * step + (step - bw) / 2

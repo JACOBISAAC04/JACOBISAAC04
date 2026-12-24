@@ -47,7 +47,7 @@ Our hero is building **Bullseye.Ai**, going deeper into PyTorch, object tracking
 
 <div align="center">
 
-<a href="https://github.com/JACOBISAAC04"><img src="assets/activity.svg" width="772" alt="GitHub contributions, longest streak and weekly activity" /></a>
+<a href="https://github.com/JACOBISAAC04"><img src="assets/activity.svg" width="772" alt="GitHub contributions, current streak, longest streak and weekly activity" /></a>
 
 <br />
 
