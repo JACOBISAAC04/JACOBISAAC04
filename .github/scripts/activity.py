@@ -1,5 +1,5 @@
 """Draws assets/activity.svg from GitHub contribution data (standard library only)."""
-import json, math, os, sys, urllib.request
+import json, math, os, sys, urllib.error, urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -22,6 +22,38 @@ def query(q):
     return body["data"]["user"]
 
 
+def rest(path):
+    """Every item of a paged GitHub REST list."""
+    items, page = [], 1
+    while True:
+        req = urllib.request.Request(
+            f"https://api.github.com/{path}{'&' if '?' in path else '?'}per_page=100&page={page}",
+            headers={"Authorization": "bearer " + os.environ["GITHUB_TOKEN"], "Accept": "application/vnd.github+json"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                batch = json.load(resp)
+        except urllib.error.HTTPError as e:
+            if e.code == 409:  # empty repository
+                return items
+            raise
+        items += batch
+        if len(batch) < 100:
+            return items
+        page += 1
+
+
+def claude_days():
+    """Commits Claude made for me in my own public repos, which GitHub's graph leaves out."""
+    days = {}
+    for repo in rest(f"users/{USER}/repos?type=owner"):
+        if repo["fork"]:
+            continue
+        for c in rest(f"repos/{repo['full_name']}/commits?author=claude"):
+            d = date.fromisoformat(c["commit"]["author"]["date"][:10])
+            days[d] = days.get(d, 0) + 1
+    return days
+
+
 def fetch():
     today = datetime.now(timezone.utc).date()
     start = int(query(f'{{user(login:"{USER}"){{createdAt}}}}')["createdAt"][:4])
@@ -34,6 +66,9 @@ def fetch():
                 k = date.fromisoformat(d["date"])
                 if k <= today:
                     days[k] = d["contributionCount"]
+    for d, n in claude_days().items():
+        if d <= today:
+            days[d] = days.get(d, 0) + n
     return days, today
 
 
@@ -128,7 +163,7 @@ def render(days, today):
         if i == 0 and weeks[1].month == w.month or i and w.month != weeks[i - 1].month:
             out.append(text(f"{w:%b}".upper(), x - 1, base + 33, 18, "#fff8e2"))
     out.append(f'<path fill="{INK}" opacity=".55" d="M0 {base}h{W}v{H - base}H0z"/><path stroke="{INK}" stroke-width="5" d="M0 {base}h{W}"/>')
-    label = (f"{s['total']} contributions {first}. Longest streak {s['best']} {plural(s['best'])}. "
+    label = (f"{s['total']} contributions {first}, including commits made with Claude. Longest streak {s['best']} {plural(s['best'])}. "
              f"Current streak {s['cur']} {plural(s['cur'])}. Weekly activity for the last {WEEKS} weeks.")
     frame = f"M6 6H{W - 6}V{H - 6}H6Z"
     # month labels sit above the dark strip
